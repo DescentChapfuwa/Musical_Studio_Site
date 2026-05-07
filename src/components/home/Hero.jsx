@@ -2,13 +2,13 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { SplitText, ScrollTrigger } from "gsap/all";
 import { useRef } from "react";
-import { useMediaQuery } from "react-responsive";
+
 
 gsap.registerPlugin(SplitText, ScrollTrigger);
 
 const Hero = () => {
   const videoRef = useRef();
-  const isMobile = useMediaQuery({ maxWidth: 767 });
+
 
   useGSAP(() => {
     const heroSplit = new SplitText(".title", { type: "chars,words" });
@@ -47,7 +47,7 @@ const Hero = () => {
 
   return (
     <>
-      <section id="hero" className="noisy">
+      <section id="hero" className="noisy relative overflow-hidden">
         <h1 className="title text-5xl md:text-8xl">Mchudson Entertainment</h1>
 
         <img
@@ -68,7 +68,7 @@ const Hero = () => {
           <h3 className="subtitle my-4 md:my-10">
             From idea to recording to mixing finally to release as well as distribution
           </h3>
-          <div className="text-center flex flex-row justify-center gap-4">
+          <div className="flex flex-row justify-center gap-4">
             <button className="rounded-full border-2 border-white hover:bg-white hover:text-black p-2 w-40">
               Book session
             </button>
@@ -79,7 +79,7 @@ const Hero = () => {
         </div>
       </section>
 
-      <div className="video fixed inset-0 w-screen h-screen pointer-events-none">
+      <div className="video absolute inset-0 w-screen h-screen pointer-events-none">
         <video
           ref={videoRef}
           src="/videos/input.mp4"
@@ -88,7 +88,7 @@ const Hero = () => {
           loop
           playsInline
           preload="auto"
-          className="w-full h-full object-cover"
+          className="w-full h-full  object-cover"
         />
       </div>
     </>

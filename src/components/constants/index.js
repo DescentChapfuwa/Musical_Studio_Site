@@ -13,6 +13,27 @@ const navLinks = [
   }
 ];
 
+const audiences = [
+  {
+    id: 1,
+    image: "/images/music_artist.png",
+    subheading : "Are you an artist",
+    cta: "Start Recording"
+  },
+  {
+    id: 2,
+    image: "/images/business.png",
+    subheading : "Are you a business",
+    cta: "Get a commercial"
+  },
+  {
+    id: 3,
+    image: "/images/creator.png",
+    subheading : "Are you a creator",
+    cta: "Create a video"
+  }
+]
+
 const beatmakingLists = [
   {
     name: "Amapiano",
@@ -154,6 +175,7 @@ const eventsLists = [
 
 export {
   navLinks,
+  audiences,
   beatmakingLists,
   recordingLists,
   graphicLists,
