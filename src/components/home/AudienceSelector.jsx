@@ -5,10 +5,10 @@ const AudienceSelector = () => {
   return (
     <>
       <Container>
-        <h1 className="font-modern-negra text-3xl lg:text-5xl text-center p-1 my-8">
-          Which category are you <span className="font-sans">?</span>
+        <h1 className="font-modern-negra text-3xl lg:text-5xl text-center p-1 my-15">
+          Which category are you in<span className="font-sans">?</span>
         </h1>
-        <div className="grid md:grid-cols-3 gap-5">
+        <div className="grid md:grid-cols-3 gap-10">
           {audiences.map((audience) => (
             <div
               key={audience.id}

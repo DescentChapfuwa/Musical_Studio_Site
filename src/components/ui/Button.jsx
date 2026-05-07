@@ -13,6 +13,7 @@ const Button = ({
     secondary: "bg-gray-700 text-white hover:bg-gray-600",
     outline: "border-2 border-white text-white hover:bg-white hover:text-black",
     ghost: "text-white hover:bg-gray-800",
+    leethy :"text-black border border-black hover:bg-black hover:text-white"
   };
 
   const sizes = {

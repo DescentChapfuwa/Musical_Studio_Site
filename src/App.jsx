@@ -1,6 +1,7 @@
 import Navbar from "./components/layout/Navbar"
 import Hero from "./components/home/Hero"
 import AudienceSelector from "./components/home/AudienceSelector"
+import ServicesPreview from "./components/home/ServicesPreview"
 
 
 
@@ -10,6 +11,7 @@ const App = () => {
       <Navbar/>
       <Hero/>
       <AudienceSelector/>
+      <ServicesPreview/>
     </main>
   )
 }

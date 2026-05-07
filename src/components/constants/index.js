@@ -34,6 +34,33 @@ const audiences = [
   }
 ]
 
+const services = [
+  {
+    id: 1,
+    title: "Music Production",
+    image: "/images/music_prod.png",
+    benefit : "Proffessional quality music production",
+  },
+  {
+    id: 2,
+    title: "Creative Development",
+    image: "/images/business.png",
+    benefit: "Industry level production guidance",
+  },
+  {
+    id: 3,
+    title: "Commercial Audio",
+    image: "/images/creator.png",
+    benefit: "For all your jingles,voiceovers e.t.c",
+  },
+  {
+    id: 4,
+    title: "Visual Production",
+    image: "/images/creator.png",
+    benefit: "Quality video content production",
+  }
+]
+
 const beatmakingLists = [
   {
     name: "Amapiano",
@@ -176,6 +203,7 @@ const eventsLists = [
 export {
   navLinks,
   audiences,
+  services,
   beatmakingLists,
   recordingLists,
   graphicLists,
