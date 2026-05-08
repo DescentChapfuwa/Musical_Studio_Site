@@ -10,7 +10,7 @@ const ServicesPreview = () => {
         <h1 className='font-modern-negra text-3xl lg:text-5xl text-center p-1 my-15'>Featured services</h1>
         <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-6 text-black">
             {services.map((service)=>(
-              <Card key={service.id} className='p-2'>
+              <Card key={service.id} className='p-2 my-12'>
                   <CardHeader className='mt-3 p-1 text-center font-bold font-modern-negra text-2xl'>
                       {service.title}
                   </CardHeader>

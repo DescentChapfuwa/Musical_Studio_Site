@@ -1,3 +1,12 @@
+import {
+  Lightbulb,
+  Mic2,
+  SlidersHorizontal,
+  Disc3,
+  Rocket,
+} from "lucide-react";
+
+
 const navLinks = [
   {
     id: "/",
@@ -57,9 +66,32 @@ const services = [
     id: 4,
     title: "Visual Production",
     image: "/images/creator.png",
-    benefit: "Quality video content production",
+    benefit: "Quality video content",
   }
 ]
+
+const steps = [
+  {
+    title: "IDEA",
+    icon: Lightbulb,
+  },
+  {
+    title: "RECORDING",
+    icon: Mic2,
+  },
+  {
+    title: "MIXING",
+    icon: SlidersHorizontal,
+  },
+  {
+    title: "MASTERING",
+    icon: Disc3,
+  },
+  {
+    title: "RELEASE",
+    icon: Rocket,
+  },
+];
 
 const beatmakingLists = [
   {
@@ -202,6 +234,7 @@ const eventsLists = [
 
 export {
   navLinks,
+  steps,
   audiences,
   services,
   beatmakingLists,
